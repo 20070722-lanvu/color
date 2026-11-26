@@ -1,0 +1,110 @@
+
+/* Cài đặt chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* Tiêu đề */
+header {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+/* Nội dung */
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #34495e;
+    text-align: center;
+}
+
+main > p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Các ô màu */
+div {
+    display: inline-block;
+    vertical-align: top;
+    width: 24%;
+    margin: 5px 0;
+    padding: 10px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #ccc;
+    text-align: center;
+}
+
+/* Hình ảnh */
+div img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+/* Tên màu */
+.label {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Hiệu ứng */
+div:hover {
+    background-color: #e8eef3;
+    transition: 0.3s;
+}
+
+/* Footer */
+footer {
+    background-color: #34495e;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Media query 1: 772px */
+@media screen and (min-width: 772px) {
+    div {
+        width: 45%;
+    }
+
+    div img {
+        max-height: 30vh;
+    }
+}
+
+/* Media query 2: 998px */
+@media screen and (min-width: 998px) {
+    div {
+        width: 30%;
+    }
+}
